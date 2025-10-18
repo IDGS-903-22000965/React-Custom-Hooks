@@ -1,0 +1,172 @@
+.contenedor-tareas {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.seccion-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.seccion-input input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.seccion-input input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.boton-agregar, .boton-limpiar, .boton-eliminar {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.boton-agregar {
+  background-color: #27ae60;
+  color: white;
+}
+
+.boton-agregar:hover {
+  background-color: #229954;
+  transform: translateY(-2px);
+}
+
+.boton-limpiar {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.boton-limpiar:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+.estadisticas {
+  text-align: center;
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.estadisticas strong {
+  color: #3498db;
+  font-size: 20px;
+}
+
+.lista-tareas {
+  margin-top: 20px;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  color: #95a5a6;
+  font-style: italic;
+  padding: 40px;
+}
+
+.elemento-tarea {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.elemento-tarea:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.contenido-tarea {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.id-tarea {
+  background-color: #3498db;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.titulo-tarea {
+  flex: 1;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.fecha-tarea {
+  color: #95a5a6;
+  font-size: 12px;
+}
+
+.boton-eliminar {
+  background-color: transparent;
+  border: 2px solid #e74c3c;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+.boton-eliminar:hover {
+  background-color: #e74c3c;
+}
+
+.info-hook {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #ecf0f1;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.info-hook h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.info-hook ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-hook li {
+  padding: 8px 0;
+  color: #34495e;
+}
+
+.info-hook code {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+}
